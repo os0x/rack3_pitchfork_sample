@@ -48,3 +48,7 @@ group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
+
+# gem "rack", "~> 2"
+gem "rack", "~> 3"
+gem "pitchfork"
